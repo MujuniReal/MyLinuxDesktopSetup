@@ -3,3 +3,9 @@ sudo pacman -S gnome gnome-tweaks gnome-shell-extension-dash-to-panel gnome-shel
 sudo systemctl enable gdm.service
 
 gsettings set org.gnome.desktop.interface cursor-blink false
+
+
+sudo pacman -S bash-completion
+
+for sudo completion
+complete -cf sudo
