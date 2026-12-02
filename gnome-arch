@@ -1,4 +1,5 @@
 sudo pacman -Syu
 sudo pacman -S gnome gnome-tweaks gnome-shell-extension-dash-to-panel gnome-shell-extension-appindicator gnome-extensions-app
+sudo systemctl enable gdm.service
 
 gsettings set org.gnome.desktop.interface cursor-blink false
